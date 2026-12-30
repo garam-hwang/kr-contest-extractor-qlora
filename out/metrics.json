@@ -1,0 +1,298 @@
+{
+  "run_at_utc": "2026-12-29T18:23:26.816398Z",
+  "model_id": "Qwen/Qwen3-4B-Instruct-2507",
+  "model_params_billions": 4.02,
+  "model_license": "apache-2.0",
+  "gpu": "Tesla T4",
+  "gpu_memory_gb": 14.56,
+  "gpu_count_visible": 1,
+  "lib_versions": {
+    "transformers": "4.57.6",
+    "peft": "0.18.1",
+    "bitsandbytes": "0.51.0",
+    "accelerate": "1.12.0",
+    "tokenizers": "0.22.2",
+    "huggingface_hub": "0.36.2"
+  },
+  "dataset": {
+    "n_train": 102,
+    "n_test": 31,
+    "train": {
+      "eligible": {
+        "False": 68,
+        "True": 34
+      },
+      "reasons": {
+        "지역": 13,
+        "대상": 24,
+        "연령": 13,
+        "마감": 10,
+        "오프라인필수": 18
+      },
+      "online_only": {
+        "True": 84,
+        "False": 18
+      }
+    },
+    "test": {
+      "eligible": {
+        "True": 12,
+        "False": 19
+      },
+      "reasons": {
+        "오프라인필수": 6,
+        "지역": 4,
+        "마감": 2,
+        "대상": 7,
+        "연령": 3
+      },
+      "online_only": {
+        "True": 25,
+        "False": 6
+      }
+    }
+  },
+  "max_len": 1216,
+  "max_new_tokens": 160,
+  "lora": {
+    "r": 16,
+    "alpha": 32,
+    "dropout": 0.05,
+    "target_modules": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ],
+    "trainable_params": 33030144,
+    "all_params": 4055498240
+  },
+  "train": {
+    "epochs": 3,
+    "grad_accum": 8,
+    "lr": 0.0002,
+    "log": [
+      {
+        "epoch": 1,
+        "mean_loss": 1.307,
+        "nonfinite_steps": 0,
+        "seconds": 476.6
+      },
+      {
+        "epoch": 2,
+        "mean_loss": 0.2301,
+        "nonfinite_steps": 0,
+        "seconds": 477.5
+      },
+      {
+        "epoch": 3,
+        "mean_loss": 0.1286,
+        "nonfinite_steps": 0,
+        "seconds": 477.8
+      }
+    ],
+    "seconds": 1431.9,
+    "peak_vram_gb": 6.75
+  },
+  "timing_seconds": {
+    "load": 52.7,
+    "base_eval": 64.2,
+    "train": 1431.9,
+    "ft_eval": 118.3
+  },
+  "base_metrics": {
+    "label": "base",
+    "n": 31,
+    "json_valid_rate": 1.0,
+    "json_lenient_rate": 1.0,
+    "schema_valid_rate": 0.9032,
+    "all_fields_exact_rate": 0.0968,
+    "macro_field_exact": 0.7742,
+    "fields": {
+      "공고명": {
+        "exact_rate": 0.8387
+      },
+      "대상": {
+        "exact_rate": 0.5806,
+        "f1_micro": 0.8387,
+        "precision_micro": 0.907,
+        "recall_micro": 0.78,
+        "tp": 39,
+        "fp": 4,
+        "fn": 11
+      },
+      "마감일": {
+        "exact_rate": 1.0
+      },
+      "제출형식": {
+        "exact_rate": 1.0,
+        "f1_micro": 1.0,
+        "precision_micro": 1.0,
+        "recall_micro": 1.0,
+        "tp": 46,
+        "fp": 0,
+        "fn": 0
+      },
+      "온라인전용": {
+        "exact_rate": 1.0
+      },
+      "지원가능": {
+        "exact_rate": 0.6129
+      },
+      "지원불가사유": {
+        "exact_rate": 0.3871,
+        "f1_micro": 0.3478,
+        "precision_micro": 0.3333,
+        "recall_micro": 0.3636,
+        "tp": 8,
+        "fp": 16,
+        "fn": 14
+      }
+    }
+  },
+  "qlora_metrics": {
+    "label": "fine_tuned",
+    "n": 31,
+    "json_valid_rate": 1.0,
+    "json_lenient_rate": 1.0,
+    "schema_valid_rate": 0.9677,
+    "all_fields_exact_rate": 0.4516,
+    "macro_field_exact": 0.8894,
+    "fields": {
+      "공고명": {
+        "exact_rate": 1.0
+      },
+      "대상": {
+        "exact_rate": 0.871,
+        "f1_micro": 0.96,
+        "precision_micro": 0.96,
+        "recall_micro": 0.96,
+        "tp": 48,
+        "fp": 2,
+        "fn": 2
+      },
+      "마감일": {
+        "exact_rate": 1.0
+      },
+      "제출형식": {
+        "exact_rate": 1.0,
+        "f1_micro": 1.0,
+        "precision_micro": 1.0,
+        "recall_micro": 1.0,
+        "tp": 46,
+        "fp": 0,
+        "fn": 0
+      },
+      "온라인전용": {
+        "exact_rate": 1.0
+      },
+      "지원가능": {
+        "exact_rate": 0.7742
+      },
+      "지원불가사유": {
+        "exact_rate": 0.5806,
+        "f1_micro": 0.6087,
+        "precision_micro": 0.5833,
+        "recall_micro": 0.6364,
+        "tp": 14,
+        "fp": 10,
+        "fn": 8
+      }
+    }
+  },
+  "comparison": [
+    {
+      "metric": "JSON 유효율 (strict)",
+      "base": 1.0,
+      "qlora": 1.0,
+      "delta": 0.0
+    },
+    {
+      "metric": "JSON 파싱 가능 (lenient)",
+      "base": 1.0,
+      "qlora": 1.0,
+      "delta": 0.0
+    },
+    {
+      "metric": "스키마 유효율",
+      "base": 0.9032,
+      "qlora": 0.9677,
+      "delta": 0.0645
+    },
+    {
+      "metric": "전체 7필드 완전 일치",
+      "base": 0.0968,
+      "qlora": 0.4516,
+      "delta": 0.3548
+    },
+    {
+      "metric": "필드별 exact 평균",
+      "base": 0.7742,
+      "qlora": 0.8894,
+      "delta": 0.1152
+    },
+    {
+      "metric": "공고명 exact",
+      "base": 0.8387,
+      "qlora": 1.0,
+      "delta": 0.1613
+    },
+    {
+      "metric": "대상 exact",
+      "base": 0.5806,
+      "qlora": 0.871,
+      "delta": 0.2904
+    },
+    {
+      "metric": "대상 F1(micro)",
+      "base": 0.8387,
+      "qlora": 0.96,
+      "delta": 0.1213
+    },
+    {
+      "metric": "마감일 exact",
+      "base": 1.0,
+      "qlora": 1.0,
+      "delta": 0.0
+    },
+    {
+      "metric": "제출형식 exact",
+      "base": 1.0,
+      "qlora": 1.0,
+      "delta": 0.0
+    },
+    {
+      "metric": "제출형식 F1(micro)",
+      "base": 1.0,
+      "qlora": 1.0,
+      "delta": 0.0
+    },
+    {
+      "metric": "온라인전용 exact",
+      "base": 1.0,
+      "qlora": 1.0,
+      "delta": 0.0
+    },
+    {
+      "metric": "지원가능 exact",
+      "base": 0.6129,
+      "qlora": 0.7742,
+      "delta": 0.1613
+    },
+    {
+      "metric": "지원불가사유 exact",
+      "base": 0.3871,
+      "qlora": 0.5806,
+      "delta": 0.1935
+    },
+    {
+      "metric": "지원불가사유 F1(micro)",
+      "base": 0.3478,
+      "qlora": 0.6087,
+      "delta": 0.2609
+    }
+  ]
+}

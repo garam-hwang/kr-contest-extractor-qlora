@@ -1,0 +1,137 @@
+{
+  "seed": 42,
+  "n_total": 133,
+  "n_train": 102,
+  "n_test": 31,
+  "validation_errors": 0,
+  "splits": {
+    "train": {
+      "eligible": {
+        "False": 68,
+        "True": 34
+      },
+      "online_only": {
+        "True": 84,
+        "False": 18
+      },
+      "reasons": {
+        "지역": 13,
+        "대상": 24,
+        "연령": 13,
+        "마감": 10,
+        "오프라인필수": 18
+      },
+      "num_reasons": {
+        "1": 60,
+        "0": 34,
+        "2": 6,
+        "3": 2
+      },
+      "targets": {
+        "지역주민": 45,
+        "대학생": 33,
+        "일반인": 20,
+        "청년": 18,
+        "대학원생": 14,
+        "청소년": 12,
+        "누구나": 11,
+        "소상공인": 5,
+        "고등학생": 3,
+        "기업": 2,
+        "중학생": 2
+      },
+      "formats": {
+        "PDF": 60,
+        "HWPX": 22,
+        "영상링크": 16,
+        "이미지": 10,
+        "HWP": 9,
+        "DOCX": 7,
+        "PPTX": 7
+      },
+      "deadline_null": 5,
+      "deadline_past": 10,
+      "layouts": {
+        "bullet2": 33,
+        "mixed": 25,
+        "bullet1": 31,
+        "prose": 13
+      },
+      "scenarios": {
+        "region_fail": 9,
+        "extra_fail": 8,
+        "clean_eligible": 20,
+        "tricky_online_true": 9,
+        "age_fail": 10,
+        "target_fail": 12,
+        "deadline_fail": 7,
+        "multi_fail": 8,
+        "offline_fail": 14,
+        "null_deadline": 5
+      }
+    },
+    "test": {
+      "eligible": {
+        "True": 12,
+        "False": 19
+      },
+      "online_only": {
+        "True": 25,
+        "False": 6
+      },
+      "reasons": {
+        "오프라인필수": 6,
+        "지역": 4,
+        "마감": 2,
+        "대상": 7,
+        "연령": 3
+      },
+      "num_reasons": {
+        "0": 12,
+        "1": 17,
+        "3": 1,
+        "2": 1
+      },
+      "targets": {
+        "지역주민": 14,
+        "대학생": 10,
+        "일반인": 8,
+        "대학원생": 7,
+        "누구나": 3,
+        "청년": 3,
+        "고등학생": 2,
+        "청소년": 2,
+        "소상공인": 1
+      },
+      "formats": {
+        "PDF": 20,
+        "이미지": 7,
+        "영상링크": 7,
+        "DOCX": 5,
+        "HWPX": 3,
+        "HWP": 3,
+        "PPTX": 1
+      },
+      "deadline_null": 3,
+      "deadline_past": 2,
+      "layouts": {
+        "mixed": 6,
+        "prose": 7,
+        "bullet1": 8,
+        "bullet2": 10
+      },
+      "scenarios": {
+        "null_deadline": 3,
+        "offline_fail": 4,
+        "region_fail": 3,
+        "deadline_fail": 2,
+        "clean_eligible": 6,
+        "multi_fail": 2,
+        "tricky_online_true": 3,
+        "extra_fail": 2,
+        "age_fail": 3,
+        "target_fail": 3
+      }
+    }
+  }
+}

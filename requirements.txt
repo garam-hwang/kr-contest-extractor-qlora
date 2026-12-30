@@ -1,0 +1,10 @@
+# Korean contest notice -> JSON extractor (QLoRA on Kaggle T4)
+# Library versions pinned in the Kaggle notebook (Version 1, transformers 4.57.6 stack)
+transformers==4.57.6
+peft==0.18.1
+bitsandbytes==0.51.0
+accelerate==1.12.0
+tokenizers==0.22.2
+huggingface_hub==0.36.2
+# only needed for make_results_chart.py (local re-render of out/results_table.png)
+matplotlib

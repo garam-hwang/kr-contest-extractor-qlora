@@ -1,0 +1,11 @@
+KR Contest Extractor QLoRA
+Copyright 2026 Garam Hwang
+
+This repository is licensed under the Apache License, Version 2.0 (see LICENSE).
+The synthetic dataset is released under the same license. The LoRA adapter
+produced by the Kaggle notebook (available in the notebook's Output tab) is
+likewise released under the Apache License, Version 2.0.
+
+This project uses the base model Qwen/Qwen3-4B-Instruct-2507
+(https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507), licensed under the
+Apache License, Version 2.0.
